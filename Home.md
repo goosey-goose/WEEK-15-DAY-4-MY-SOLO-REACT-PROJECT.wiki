@@ -1,4 +1,4 @@
-![schema_map](https://flic.kr/p/2m6RpD4)
+![schema_map](https://www.flickr.com/photos/193354503@N08/51262050393/in/dateposted-public/)
 
 # Database Schema
 

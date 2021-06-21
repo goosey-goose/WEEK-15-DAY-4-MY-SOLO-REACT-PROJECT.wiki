@@ -1,4 +1,4 @@
-https://flic.kr/p/2m6RpD4
+![schema_map](https://flic.kr/p/2m6RpD4)
 
 # Database Schema
 

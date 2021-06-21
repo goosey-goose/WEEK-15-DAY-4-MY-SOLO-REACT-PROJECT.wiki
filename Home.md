@@ -1,4 +1,4 @@
-[[https://www.flickr.com/photos/193354503@N08/51262050393/in/dateposted-public/]]
+[[<a data-flickr-embed="true" href="https://www.flickr.com/photos/193354503@N08/51262050393/in/dateposted-public/" title="Screenshot 2021-06-21 085203"><img src="https://live.staticflickr.com/65535/51262050393_fa0fd59d64_b.jpg" width="1024" height="630" alt="Screenshot 2021-06-21 085203"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>]]
 
 # Database Schema
 
